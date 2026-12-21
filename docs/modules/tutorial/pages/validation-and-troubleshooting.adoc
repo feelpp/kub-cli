@@ -7,7 +7,6 @@
 :description: Validate manifests and diagnose common issues in dataset, simulation, and dashboard workflows
 :page-tags: tutorial, validation, troubleshooting
 :sectanchors:
-:sectnums:
 
 include::partial$sample-vars.adoc[]
 

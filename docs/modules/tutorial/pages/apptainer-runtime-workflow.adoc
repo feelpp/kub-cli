@@ -7,7 +7,6 @@
 :description: Run kub-simulate with the kub-cli Apptainer wrapper settings
 :page-tags: tutorial, apptainer, simulation, kub-simulate
 :sectanchors:
-:sectnums:
 
 include::partial$sample-vars.adoc[]
 

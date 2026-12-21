@@ -7,7 +7,6 @@
 :description: Submit preprocessing and simulation jobs using kub-simulate
 :page-tags: tutorial, simulation, kub-simulate
 :sectanchors:
-:sectnums:
 
 include::partial$sample-vars.adoc[]
 
